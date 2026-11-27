@@ -6,15 +6,15 @@
 
 Soy **Winder Landaeta** y trabajo como barbero. Empecé este proyecto pensando en las cosas que necesitamos llevar al día en la barbería: los servicios de cada uno, las comisiones, los gastos y el cierre de caja.
 
-Quería poder registrar todo desde la PC del local y que cada barbero pudiera entrar desde su teléfono para revisar lo suyo. También que el dueño pudiera consultar cómo va el negocio sin tener que estar frente a esa computadora.
+Quise reunir el registro de servicios y el control de la barbería en un mismo sistema, con perfiles pensados para lo que necesita cada área.
 
 **El sistema ya está funcionando como piloto en una barbería.** Lo estamos usando y revisando con el trabajo real para encontrar lo que haya que mejorar.
 
-## Una idea que nos ayudó bastante
+## Una idea que fui desarrollando
 
-El dueño me pidió que pudiera elegir a un barbero y ver cuántos cortes, barbas, cortes con barba y otros servicios lleva hechos durante el mes. Fuimos agregando ese detalle tanto en su panel como en la cuenta de cada barbero.
+Una de mis ideas fue poder consultar qué servicios lleva cada barbero y cómo va su actividad durante el mes. Fui incorporando esa información en los distintos perfiles, según lo que necesita ver cada uno.
 
-Es una de las cosas que más me gusta de este proyecto: las ideas van saliendo de lo que necesitamos en el local.
+El proyecto sigue tomando forma con el uso en la barbería. A medida que avanzo con el piloto van surgiendo ideas y mejoras que puedo llevar al sistema.
 
 <img src="panel-ilustrativo.svg" alt="Recreación del panel con un barbero ficticio y cantidades por tipo de servicio" width="100%">
 
