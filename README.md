@@ -12,7 +12,7 @@ Quise reunir el registro de servicios y el control de la barbería en un mismo s
 
 ## Una idea que fui desarrollando
 
-Una de mis ideas fue poder consultar qué servicios lleva cada barbero y cómo va su actividad durante el mes. Fui incorporando esa información en los distintos perfiles, según lo que necesita ver cada uno.
+Una de tantas ideas fue poder consultar qué servicios lleva cada barbero y cómo va su actividad durante el mes. Fui incorporando esa información en los distintos perfiles, según lo que necesita ver cada uno.
 
 El proyecto sigue tomando forma con el uso en la barbería. A medida que avanzo con el piloto van surgiendo ideas y mejoras que puedo llevar al sistema.
 
