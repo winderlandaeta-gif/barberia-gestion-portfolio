@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Vista ilustrativa del panel con datos ficticios</title><desc id="desc">Recreación del panel, no una captura comercial. Alex es ficticio: 12 servicios, 328000 pesos de facturación, 164000 de comisiones, con 7 cortes, 3 barbas y 2 cortes con barba.</desc>
+<rect width="1200" height="820" rx="18" fill="#101722"/>
+<path d="M18 0H1182Q1200 0 1200 18V45H0V18Q0 0 18 0" fill="#16483d"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="600" y="29" text-anchor="middle" fill="#b2ffe6" font-size="14" font-weight="600">RECREACIÓN ILUSTRATIVA · DATOS Y PERSONAS FICTICIOS</text>
+<text x="44" y="88" fill="#8de6c9" font-size="13" letter-spacing="2">BARBERÍA · ADMINISTRACIÓN</text><text x="42" y="132" fill="#eff4fa" font-size="34" font-weight="700">Resumen del negocio</text><text x="44" y="166" fill="#acbbce" font-size="17">Consulta por barbero y período</text>
+<rect x="40" y="195" width="1120" height="118" rx="14" fill="#192334" stroke="#304055"/>
+<text x="62" y="225" fill="#dce5ef" font-size="15">Barbero</text><rect x="60" y="238" width="320" height="49" rx="8" fill="#1d2a3d" stroke="#526278"/><text x="76" y="269" fill="#eff4fa" font-size="17">Alex (ficticio)</text><text x="349" y="268" fill="#acbbce" font-size="17">⌄</text>
+<text x="406" y="225" fill="#dce5ef" font-size="15">Período</text><rect x="404" y="238" width="320" height="49" rx="8" fill="#1d2a3d" stroke="#526278"/><text x="420" y="269" fill="#eff4fa" font-size="17">Mes</text>
+<text x="750" y="225" fill="#dce5ef" font-size="15">Fecha de referencia</text><rect x="748" y="238" width="250" height="49" rx="8" fill="#1d2a3d" stroke="#526278"/><text x="765" y="269" fill="#eff4fa" font-size="17">27/11/2026</text><rect x="1018" y="238" width="120" height="49" rx="8" fill="#27433f" stroke="#649f8e"/><text x="1078" y="269" text-anchor="middle" fill="#d2ffef" font-size="15">Consultar</text>
+<text x="43" y="350" fill="#dce5ef" font-size="18" font-weight="600">Alex · Noviembre de 2026</text>
+<g fill="#192334" stroke="#304055"><rect x="40" y="371" width="268" height="119" rx="14"/><rect x="324" y="371" width="268" height="119" rx="14"/><rect x="608" y="371" width="268" height="119" rx="14"/><rect x="892" y="371" width="268" height="119" rx="14"/></g>
+<g fill="#acbbce" font-size="15"><text x="61" y="405">Facturación</text><text x="345" y="405">Servicios realizados</text><text x="629" y="405">Comisiones</text><text x="913" y="405">Aporte antes de gastos</text></g>
+<g fill="#eff4fa" font-size="31" font-weight="700"><text x="61" y="454">$ 328.000</text><text x="345" y="454">12</text><text x="629" y="454">$ 164.000</text><text x="913" y="454">$ 164.000</text></g>
+<rect x="40" y="512" width="1120" height="260" rx="14" fill="#192334" stroke="#304055"/><text x="62" y="548" fill="#eff4fa" font-size="21" font-weight="700">Servicios de Alex por tipo</text><text x="62" y="578" fill="#acbbce" font-size="15">Las categorías sin movimientos muestran cero. Los anulados no suman.</text>
+<g fill="#1d2a3d" stroke="#304055"><rect x="61" y="598" width="249" height="103" rx="11"/><rect x="330" y="598" width="249" height="103" rx="11"/><rect x="599" y="598" width="249" height="103" rx="11"/><rect x="868" y="598" width="269" height="103" rx="11"/></g>
+<g fill="#acbbce" font-size="17"><text x="80" y="631">Corte</text><text x="349" y="631">Barba</text><text x="618" y="631">Corte y Barba</text><text x="887" y="631">Otras categorías</text></g>
+<g fill="#8de6c9" font-size="32" font-weight="700"><text x="80" y="679">7</text><text x="349" y="679">3</text><text x="618" y="679">2</text><text x="887" y="679">0</text></g>
+<text x="63" y="746" fill="#eff4fa" font-size="19" font-weight="700">Total de todos los servicios: 12</text>
+<text x="600" y="804" text-anchor="middle" fill="#8297aa" font-size="12">Ilustración de portafolio · No contiene registros de la barbería</text></g>
+</svg>

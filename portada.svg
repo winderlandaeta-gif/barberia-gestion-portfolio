@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+<title id="title">Gestión de barbería — Winder Landaeta</title><desc id="desc">Presentación de una aplicación web en piloto de una sede, con registro, consulta personal y control del negocio.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102a2b"/><stop offset="1" stop-color="#101722"/></linearGradient></defs>
+<rect width="1280" height="340" rx="24" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><rect x="54" y="40" width="185" height="34" rx="17" fill="#1d473e"/><circle cx="74" cy="57" r="5" fill="#8de6c9"/><text x="90" y="63" fill="#b0f5dd" font-size="14" font-weight="600">PILOTO · UNA SEDE</text>
+<text x="54" y="144" fill="#f1f6fb" font-size="53" font-weight="700">Gestión de barbería</text>
+<text x="57" y="190" fill="#b8c7d7" font-size="23">Una necesidad del local, convertida en una aplicación web.</text>
+<text x="57" y="241" fill="#8de6c9" font-size="19" font-weight="600">Registro · Comisiones · Gastos · Cierres</text>
+<text x="57" y="291" fill="#9aaec2" font-size="17">Winder Landaeta / Proyecto de portafolio</text>
+<g transform="translate(985 76)"><rect width="220" height="184" rx="18" fill="#192334" stroke="#385164"/><rect x="20" y="23" width="180" height="10" rx="5" fill="#304558"/><rect x="20" y="56" width="82" height="53" rx="9" fill="#213e3c"/><rect x="116" y="56" width="84" height="53" rx="9" fill="#233144"/><path d="M25 154 L64 136 L101 143 L140 121 L190 114" fill="none" stroke="#8de6c9" stroke-width="5" stroke-linejoin="round"/><circle cx="190" cy="114" r="5" fill="#8de6c9"/></g></g>
+</svg>
