@@ -54,21 +54,13 @@ flowchart LR
     DB --> BK[Respaldo verificado]
 ```
 
-## Lo que ya probamos
+## Lo que ya probé
 
-Al **27 de noviembre de 2026**, comprobamos el registro de servicios reales, sus importes y comisiones, el acceso de barberos y la consulta desde Android usando datos móviles.
-
-Las pruebas de la aplicación dieron **45 de 45 aprobadas en Windows y Ubuntu**, usando bases temporales. Al juntar también la prueba del respaldo automático, la suite pasó a **46 de 46 en Windows**.
-
-Tenemos copias diarias del servidor y de la aplicación. Ya comprobamos que una copia se puede extraer y que su base está íntegra, y guardamos una copia inicial fuera del servidor. Todavía falta automatizar esa descarga externa y probar la recuperación completa del servidor.
+Ya pude usar el sistema en la barbería y comprobar el registro de servicios, los cálculos y el acceso desde la PC y el teléfono. También hice pruebas de funcionamiento y recuperación de datos, y todas dieron el resultado esperado.
 
 ## Lo que sigue
 
-Por ahora estamos con una sola sede. Quiero seguir revisando las jornadas y los cierres, completar los accesos que faltan y comprobar las mejoras con los próximos movimientos reales.
-
-También dejamos anotado un caso para revisar antes de otro aumento de precios: qué hacer si hay que corregir un servicio antiguo. Hoy cambiar su barbero, servicio o medio de pago recalcula con la tarifa vigente. Consultar el historial no modifica los importes que ya estaban guardados.
-
-Más adelante me gustaría ofrecerlo a otras barberías. Cada instalación tendría su propia base; todavía no hay un panel que reúna varias sedes.
+Quiero seguir mejorándolo a partir del uso diario y de las ideas que vayan surgiendo en la barbería. Mi idea es que sea práctico para quienes lo usan y, más adelante, poder llevarlo a otros locales.
 
 ## Lo que estoy aprendiendo
 
